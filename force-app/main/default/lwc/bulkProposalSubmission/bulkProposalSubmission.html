@@ -1,0 +1,80 @@
+<template>
+  <template lwc:if={hasAccess}>
+    <lightning-card title="Proposal Management">
+      <div class="slds-p-horizontal_medium">
+        <lightning-button 
+          label="Submit Proposals For Approval" 
+          variant="brand" 
+          onclick={handleShowModal}
+          disabled={isLoading}
+          class="slds-m-bottom_medium">
+        </lightning-button>
+      </div>
+    </lightning-card>
+  </template>
+
+  <template lwc:if={showModal}>
+    <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+      <div class="slds-modal__container">
+        <header class="slds-modal__header">
+          <lightning-button-icon 
+            icon-name="utility:close" 
+            onclick={handleCloseModal} 
+            alternative-text="close" 
+            variant="bare-inverse" 
+            class="slds-modal__close">
+          </lightning-button-icon>
+          <h2 class="slds-text-heading_medium slds-hyphenate">Select Proposals for Submission</h2>
+        </header>
+        <div class="slds-modal__content slds-p-around_medium">
+          <template lwc:if={isLoadingProposals}>
+            <lightning-spinner alternative-text="Loading proposals..."></lightning-spinner>
+          </template>
+          <template lwc:elseif={draftProposals.length}>
+            <div class="slds-form-element">
+              <fieldset class="slds-form-element">
+                <legend class="slds-form-element__legend slds-form-element__label">Draft Proposals</legend>
+                <div class="slds-form-element__control">
+                  <template for:each={draftProposals} for:item="proposal">
+                    <div key={proposal.Id} class="slds-checkbox slds-m-bottom_small">
+                      <input type="checkbox" 
+                        id={proposal.Id} 
+                        value={proposal.Id} 
+                        onchange={handleProposalSelection} />
+                      <label class="slds-checkbox__label" for={proposal.Id}>
+                        <span class="slds-checkbox_faux"></span>
+                        <span class="slds-form-element__label">
+                          {proposal.Name} - {proposal.Amount__c} ({proposal.Account__r.Name})
+                        </span>
+                      </label>
+                    </div>
+                  </template>
+                </div>
+              </fieldset>
+            </div>
+          </template>
+          <template lwc:else>
+            <p class="slds-text-body_regular">No draft proposals available for submission.</p>
+          </template>
+        </div>
+        <footer class="slds-modal__footer">
+          <lightning-button 
+            label="Cancel" 
+            onclick={handleCloseModal}>
+          </lightning-button>
+          <lightning-button 
+            label="Submit Selected" 
+            variant="brand" 
+            onclick={handleBulkSubmit} 
+            disabled={isSubmitting}
+            class="slds-m-left_x-small">
+          </lightning-button>
+          <template lwc:if={isSubmitting}>
+            <lightning-spinner size="small" class="slds-m-left_small"></lightning-spinner>
+          </template>
+        </footer>
+      </div>
+    </section>
+    <div class="slds-backdrop slds-backdrop_open"></div>
+  </template>
+</template>

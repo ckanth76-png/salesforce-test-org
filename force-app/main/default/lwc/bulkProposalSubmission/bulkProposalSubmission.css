@@ -1,0 +1,19 @@
+.slds-modal__container {
+  max-width: 50rem;
+}
+
+.slds-checkbox {
+  padding: 0.5rem;
+  border: 1px solid #d8dde6;
+  border-radius: 0.25rem;
+  background-color: #fafaf9;
+}
+
+.slds-checkbox:hover {
+  background-color: #f3f3f2;
+}
+
+.slds-form-element__legend {
+  font-weight: bold;
+  margin-bottom: 1rem;
+}

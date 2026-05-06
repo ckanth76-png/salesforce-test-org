@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "bundleId": "bundle-2026-05-06T13-32-33-392Z",
+  "label": "Bundle: 2 component(s) across 1 plan(s)",
+  "description": null,
+  "createdAt": "2026-05-06T13:32:33.394Z",
+  "steps": [
+    {
+      "id": 919,
+      "planId": 218,
+      "planTitle": "Partner Bulk Proposal Submission Feature",
+      "conversationId": 118,
+      "conversationTitle": "User Story As an MDF Admin, I want to control whic...",
+      "metadataType": "ApexClass",
+      "operation": "create",
+      "componentName": "BulkProposalSubmissionController",
+      "objectName": null,
+      "status": "deployed"
+    },
+    {
+      "id": 921,
+      "planId": 218,
+      "planTitle": "Partner Bulk Proposal Submission Feature",
+      "conversationId": 118,
+      "conversationTitle": "User Story As an MDF Admin, I want to control whic...",
+      "metadataType": "LightningComponentBundle",
+      "operation": "create",
+      "componentName": "bulkProposalSubmission",
+      "objectName": null,
+      "status": "deployed"
+    },
+    {
+      "id": 922,
+      "planId": 219,
+      "planTitle": "Recreate BulkProposalSubmissionController_Test",
+      "conversationId": 118,
+      "conversationTitle": "User Story As an MDF Admin, I want to control whic...",
+      "metadataType": "ApexClass",
+      "operation": "update",
+      "componentName": "BulkProposalSubmissionController_Test",
+      "objectName": null,
+      "status": "deployed"
+    }
+  ]
+}
