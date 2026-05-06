@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "planId": 194,
+  "title": "Dynamic Multi-Object Smart Search & Linker",
+  "description": "Implement a custom LWC search component on Account pages that allows sales users to search across Leads and Opportunities simultaneously and link them to the current Account with one-click actions. Includes real-time SOSL search, visual status indicators, conflict prevention, and bulkified DML operations.",
+  "status": "partially_failed",
+  "steps": [
+    {
+      "id": 785,
+      "order": 1,
+      "metadataType": "CustomField",
+      "operation": "create",
+      "componentName": "Lead.Account__c",
+      "objectName": "Lead",
+      "status": "deployed"
+    },
+    {
+      "id": 786,
+      "order": 2,
+      "metadataType": "ApexClass",
+      "operation": "create",
+      "componentName": "SmartSearchController",
+      "objectName": null,
+      "status": "deployed"
+    },
+    {
+      "id": 787,
+      "order": 3,
+      "metadataType": "LightningComponentBundle",
+      "operation": "create",
+      "componentName": "smartSearchLinker",
+      "objectName": null,
+      "status": "failed"
+    }
+  ]
+}

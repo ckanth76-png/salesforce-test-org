@@ -1,0 +1,28 @@
+.search-input {
+  margin-bottom: 0.5rem;
+}
+
+.results-container {
+  border: 1px solid #d8dde6;
+  border-radius: 0.25rem;
+  padding: 0.25rem;
+  background-color: #fafaf9;
+}
+
+.result-item {
+  background-color: white;
+  border-radius: 0.25rem;
+  transition: box-shadow 0.15s ease-in-out;
+}
+
+.result-item:hover {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.slds-scrollable_y {
+  overflow-y: auto;
+}
+
+:host {
+  display: block;
+}

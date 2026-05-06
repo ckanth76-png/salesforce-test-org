@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": 785,
+  "order": 1,
+  "metadataType": "CustomField",
+  "operation": "create",
+  "componentName": "Lead.Account__c",
+  "objectName": "Lead",
+  "status": "deployed",
+  "definition": {
+    "type": "Lookup",
+    "label": "Account",
+    "description": "Links this Lead to an Account for relationship tracking and conversion purposes",
+    "referenceTo": "Account",
+    "relationshipName": "Leads",
+    "relationshipLabel": "Leads"
+  }
+}
