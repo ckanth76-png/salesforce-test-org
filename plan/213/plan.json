@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "planId": 213,
+  "title": "High Value Opportunity Validation",
+  "description": "Creates a validation rule requiring executive attention for opportunities over $50,000 to ensure proper oversight of high-value deals.",
+  "status": "deployed",
+  "steps": [
+    {
+      "id": 912,
+      "order": 1,
+      "metadataType": "ValidationRule",
+      "operation": "create",
+      "componentName": "Opportunity.High_Value_Executive_Required",
+      "objectName": "Opportunity",
+      "status": "deployed"
+    }
+  ]
+}
